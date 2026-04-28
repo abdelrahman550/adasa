@@ -1,16 +1,73 @@
-# React + Vite
+# 📸 Adasa – Photography Blog Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern photography-focused blog platform built to practice real-world frontend development concepts such as routing, search, filtering, and dynamic UI state management.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📌 Project Overview
 
-## React Compiler
+**Adasa** is a photography blog website that allows users to browse, search, filter, and view blog posts through a smooth and interactive experience.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The project focuses on building a scalable frontend architecture with strong emphasis on UI/UX, dynamic rendering, and reusable components.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🧩 Features
+
+### 🏠 Home Page
+- Main landing page of the website
+- Introduces the Adasa photography blog concept
+- Clean and modern UI design
+
+---
+
+### 📝 Blog Page (Core Feature)
+
+The Blog Page is the main feature of the application.
+
+#### ✔️ Features:
+- 🔍 **Search Functionality**
+  - Search blog posts by title or keywords
+
+- 🎯 **Category Filtering**
+  - Filter posts by category
+  - Fully dynamic filtering system
+
+- 🔄 **View Toggle**
+  - Switch between:
+    - 📊 Grid View (card layout)
+    - 📃 List View (compact layout)
+
+---
+
+### 📄 Blog Details Page
+- Displays full content of a selected blog post
+- Accessible via dynamic routing
+- Clean and focused reading experience
+
+---
+
+### ❌ 404 Page
+- Handles invalid routes
+- Displays a user-friendly “Page Not Found” screen
+
+---
+
+## 🛠️ Tech Stack
+
+- React
+- JavaScript (ES6+)
+- CSS3 / Tailwind CSS
+- React Router
+- State management for filtering, search, and UI toggles
+
+---
+
+## 🧠 What I Learned
+
+- Building dynamic search functionality
+- Implementing advanced filtering systems
+- Managing multiple UI states (Grid/List views)
+- Working with React Router for dynamic navigation
+- Structuring a scalable frontend application
+- Improving UX with clean and responsive design
